@@ -225,8 +225,8 @@ int main() {
 
 
 ## Output:
-<img width="1377" height="520" alt="image" src="https://github.com/user-attachments/assets/30375993-3ed4-425e-8e6b-82e200384d0b" />
 
+<img width="1520" height="751" alt="image" src="https://github.com/user-attachments/assets/29fd9281-6511-4e19-a26b-89a391af4b05" />
 
 ## Result:
 The program is executed successfully.
